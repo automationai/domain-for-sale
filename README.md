@@ -11,7 +11,7 @@ Static landing site for a small, curated portfolio of premium domain names.
 
 ## Contact
 
-All offers and inquiries: **jun.pan.ca@gmail.com**
+All offers and inquiries: **sales@ultravim.com**
 
 ## Site
 
